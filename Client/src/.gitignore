@@ -1,0 +1,5 @@
+authenticator.o
+client.o
+config.o
+connection.o
+file_handler.o
